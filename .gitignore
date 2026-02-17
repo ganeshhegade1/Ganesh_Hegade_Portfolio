@@ -1,0 +1,77 @@
+# Git ignore file for portfolio project
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.rej
+
+# Dependencies & Packages
+node_modules/
+package-lock.json
+yarn.lock
+.npm
+
+# Build & Compilation
+dist/
+build/
+.cache
+.parcel-cache
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary Files
+*.tmp
+*.bak
+*.temp
+
+# Large Files
+*.zip
+*.tar.gz
+*.rar
+
+# Backup Files
+*backup*
+*.backup
+
+# Testing
+coverage/
+.nyc_output/
+test/coverage/
+
+# Private Keys
+*.key
+*.pem
+private/
+
+# Config Files (if containing sensitive data)
+config/secrets/
+
+# Miscellaneous
+.eslintcache
+.stylelintcache
+*.code-workspace
